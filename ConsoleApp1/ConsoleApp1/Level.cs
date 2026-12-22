@@ -12,7 +12,7 @@ namespace ConsoleApp1
         public int Height;
         public int Width;
         public string Name;
-        public string[,] Matrix;
+        public string[,] Matrix; 
         public Level(int h, int w, string name)
         {
             Height = h;
@@ -34,7 +34,8 @@ namespace ConsoleApp1
         public void SaveToFile()
         {
             string[,] matrix = Matrix;
-            string fileName = $@"C:\Users\Елизавета\Desktop\levels\{Name}.txt"; using (StreamWriter sw = new StreamWriter(fileName))
+            string fileName = $@"C:\Users\Елизавета\Desktop\levels\{Name}.txt"; 
+            using (StreamWriter sw = new StreamWriter(fileName))
             {
                 for (int i = 0;i < Height;i++)
                 {
@@ -70,10 +71,7 @@ namespace ConsoleApp1
             return level;
         }
 
-        public void ChangeCell(int row, int col, string value)
-        {
-            Matrix[row, col] = value;
-        }
+        
 
     }
 }

@@ -7,7 +7,11 @@
       "RelativeMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\consoleapp1\\consoleapp1\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\consoleapp1\\consoleapp1\\leveleditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\leveleditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\consoleapp1\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EC5C990-9B64-4236-B456-472099CE9C71}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,17 +22,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "LevelEditor.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\LevelEditor.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\LevelEditor.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\LevelEditor.cs*",
+              "RelativeToolTip": "ConsoleApp1\\LevelEditor.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T11:48:25.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Level.cs",
               "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\Level.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Level.cs",
-              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\Level.cs*",
-              "RelativeToolTip": "ConsoleApp1\\Level.cs*",
-              "ViewState": "AgIAACEAAAAAAAAAAAAowDoAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\Level.cs",
+              "RelativeToolTip": "ConsoleApp1\\Level.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowD4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:25:27.215Z",
               "EditorCaption": ""
@@ -41,7 +58,7 @@
               "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
               "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\ConsoleApp1\\ConsoleApp1\\Program.cs*",
               "RelativeToolTip": "ConsoleApp1\\Program.cs*",
-              "ViewState": "AgIAACQAAAAAAAAAAAASwDIAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwEQAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:23:17.953Z",
               "EditorCaption": ""

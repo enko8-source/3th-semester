@@ -12,6 +12,7 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
+            
             while (true)
             {
                 Console.WriteLine("Меню:");
@@ -50,23 +51,44 @@ namespace ConsoleApp1
                                 }
                                 Console.WriteLine();
                             }
-                            Console.WriteLine("Введите строку (от 0 до " + (level.Height - 1) + ")");
-                            int row = Convert.ToInt32(Console.ReadLine());
-                            Console.WriteLine("Введите столбец (от 0 до " + (level.Width - 1) + ")");
-                            int col = Convert.ToInt32(Console.ReadLine());
-                            Console.WriteLine("Введите новое значение");
-                            string val = Console.ReadLine();
-                            level.ChangeCell(row, col, val);
+                            LevelEditor editor = new LevelEditor(level);
+
+                            Console.WriteLine("1) Поменять символ");
+                            Console.WriteLine("2) Стереть символ");
+                            int res = Convert.ToInt32(Console.ReadLine());
+                            if (res == 1)
+                            {
+                                var size = ColRow(level);
+                                Console.WriteLine("Введите новое значение");
+                                string val = Console.ReadLine();
+                                editor.ChangeCell(size.Item1, size.Item2, val);
+                            }
+                            else if (res==2)
+                            {
+                                var size = ColRow(level);
+                                editor.CellClean(size.Item1, size.Item2);
+                            }
 
                             level.SaveToFile();
                             break;
                         }
                     case "3":
                         {
-                            break;
+                            return;
                         }
                 }
             }
+        }
+
+
+        static (int, int) ColRow(Level level)
+        {
+            Console.WriteLine("Введите строку (от 0 до " + (level.Height - 1) + ")");
+            int row = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите столбец (от 0 до " + (level.Width - 1) + ")");
+            int col = Convert.ToInt32(Console.ReadLine());
+
+            return (row, col);
         }
     }
 }
