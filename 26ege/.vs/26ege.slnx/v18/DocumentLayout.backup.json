@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|solutionrelative:26ege\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{049C8C50-4125-4DE2-9674-DEABD74562B0}|Test2626\\Test2626.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\test2626\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{049C8C50-4125-4DE2-9674-DEABD74562B0}|Test2626\\Test2626.csproj|solutionrelative:test2626\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\fullline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|solutionrelative:26ege\\fullline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\timestamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|solutionrelative:26ege\\timestamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570799AF-A9FF-4154-BF7D-29263DADC28C}|\u042D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0440\u0435\u0448\u0435\u043D\u0438\u044F{570799AF-A9FF-4154-BF7D-29263DADC28C}|C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\Desktop\\demo_26.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\identifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|solutionrelative:26ege\\identifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\datavolume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|solutionrelative:26ege\\datavolume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|26ege||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13587DCD-5E50-4F6D-B7E9-3F8C7C6A73E8}|26ege\\26ege.csproj|c:\\users\\\u0435\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\pispraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\Test2626\\Test1.cs",
+              "RelativeDocumentMoniker": "Test2626\\Test1.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\Test2626\\Test1.cs",
+              "RelativeToolTip": "Test2626\\Test1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T09:07:36.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "26ege",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\26ege.csproj",
+              "RelativeDocumentMoniker": "26ege\\26ege.csproj",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\26ege.csproj",
+              "RelativeToolTip": "26ege\\26ege.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-24T09:05:24.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FullLine.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\FullLine.cs",
+              "RelativeDocumentMoniker": "26ege\\FullLine.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\FullLine.cs",
+              "RelativeToolTip": "26ege\\FullLine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:13:48.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataVolume.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\DataVolume.cs",
+              "RelativeDocumentMoniker": "26ege\\DataVolume.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\DataVolume.cs",
+              "RelativeToolTip": "26ege\\DataVolume.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:05:33.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Identifier.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\Identifier.cs",
+              "RelativeDocumentMoniker": "26ege\\Identifier.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\Identifier.cs",
+              "RelativeToolTip": "26ege\\Identifier.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:04:59.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TimeStamp.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\TimeStamp.cs",
+              "RelativeDocumentMoniker": "26ege\\TimeStamp.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\TimeStamp.cs",
+              "RelativeToolTip": "26ege\\TimeStamp.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:01:27.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "demo_26.txt",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\Desktop\\demo_26.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\demo_26.txt",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\Desktop\\demo_26.txt",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\demo_26.txt",
+              "ViewState": "AgIAAEM6AAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-24T07:57:16.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\Program.cs",
+              "RelativeDocumentMoniker": "26ege\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0415\u043B\u0438\u0437\u0430\u0432\u0435\u0442\u0430\\source\\repos\\PISPraktika1 \u2014 \u043A\u043E\u043F\u0438\u044F\\26ege\\26ege\\Program.cs",
+              "RelativeToolTip": "26ege\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T07:38:34.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

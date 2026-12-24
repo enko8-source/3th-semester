@@ -85,6 +85,7 @@ namespace ConsoleApp1
         {
             Console.WriteLine("Введите строку (от 0 до " + (level.Height - 1) + ")");
             int row = Convert.ToInt32(Console.ReadLine());
+
             Console.WriteLine("Введите столбец (от 0 до " + (level.Width - 1) + ")");
             int col = Convert.ToInt32(Console.ReadLine());
 
